@@ -1,0 +1,12 @@
+buildscript {
+    repositories { google(); mavenCentral() }
+    dependencies { classpath 'com.android.tools.build:gradle:9.1.1' }
+}
+apply plugin: 'com.android.application'
+repositories { google(); mavenCentral() }
+
+android {
+    namespace 'com.github.irdcat.nullvoice'
+    compileSdk 37
+    defaultConfig { minSdk 26; targetSdk 37 }
+}
